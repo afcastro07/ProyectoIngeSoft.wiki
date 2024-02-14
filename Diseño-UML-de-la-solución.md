@@ -1,1 +1,1 @@
-## <ul><li>Diseño UML de la solución</li></ul>
+## <ul><li>Enunciado del proyecto</li></ul>
