@@ -1,1 +1,1 @@
-## <ul><li>Enunciado del proyecto</li></ul>
+## Enunciado del proyecto
