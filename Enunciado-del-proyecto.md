@@ -1,5 +1,0 @@
-# Enunciado del proyecto
-
----
-
-# Contenido
