@@ -14,4 +14,4 @@ Permitir a los vendedores registrar ventas de productos, calculando el valor de 
 Facilitar a los vendedores el acceso a una lista de disponibilidad de productos y la capacidad de búsqueda por código de producto.
 Establecer que la venta mínima sea de 3 productos y aplicar un descuento del 25% sobre el total en compras de más de 10 productos.
 Habilitar la función para que los vendedores puedan enviar correos electrónicos a los proveedores solicitando los productos disponibles.
-Apreciamos su atención a este proyecto y esperamos que puedan proporcionarnos un presupuesto detallado y un cronograma de desarrollo. Estamos abiertos a discutir cualquier aspecto adicional que consideren relevante._
+Apreciamos su atención a este proyecto y esperamos que puedan proporcionarnos un presupuesto detallado y un cronograma de desarrollo. Estamos abiertos a discutir cualquier aspecto adicional que consideren relevante_
