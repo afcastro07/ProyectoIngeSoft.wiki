@@ -1,4 +1,4 @@
-
+![Modelo conceptual] (H:\DATOS\Downloads\DOCUMENTOS IMPORTANTES\Modelo_Conceptual.png)
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
