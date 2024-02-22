@@ -5,8 +5,8 @@
 ***
 
 # Análisis
- * [Requerimientos](https://github.com/afcastro07/ProyectoIngeSoft/wiki/An%C3%A1lisis#requerimientos)
- * [Casos de Uso](https://github.com/afcastro07/ProyectoIngeSoft/wiki/An%C3%A1lisis#casos-de-uso)
+ * [Requerimientos](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Requerimientos)
+ * [Casos de Uso](https://github.com/afcastro07/ProyectoIngeSoft/wiki/F02-Casos-de-uso)
 
 ***
 
