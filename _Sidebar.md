@@ -11,6 +11,6 @@
 ***
 
 ### Diseño UML de la solución
-* Diseño UML
+* [Diseño UML](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Modelo-conceptual)
 
 ***
