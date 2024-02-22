@@ -1,4 +1,63 @@
-(imagen del diagrama aqui)
+
+
+ID : String
+
+Producto: String
+
+Cantidad_Prod: Integer
+
+Precio_Venta: Integer
+
+
+VENTAS
+
+                              
+PRODUCTOS
+*
+
+ID: String
+
+Costo: Integer
+
+Referencia: String
+
+Marca: String
+
+Modelo: String
+
+Descripción: String
+
+Imagen: String
+
+Proveedor: String
+
+*
+
+
+
+Nombre_Provedor: String
+
+ID_Proveedor: String
+
+correo_electronico: String
+PROVEEDORES
+
+
+Email
+ID : String
+
+Proveedor: String
+
+Sujeto: String
+
+Cuerpo: String 
+
+
+
+
+
+*
+
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
