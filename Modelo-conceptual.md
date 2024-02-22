@@ -2,7 +2,7 @@
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
-|Ventas|  |  |
+|Ventas| Representa las ventas de los diferentes productos |  |
 |Productos|  |  |
 |Email| | |
 |Proveedores|  |  |
