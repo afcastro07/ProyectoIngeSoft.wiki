@@ -11,6 +11,6 @@
 ***
 
 # Diseño UML de la solución
-* Diseño UML()
+* Diseño UML
 
 ***
