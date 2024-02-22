@@ -1,5 +1,5 @@
 Requerimientos
---
-## Casos de uso
---
-## Historias de usuario
+----
+Casos de uso
+----
+Historias de usuario
