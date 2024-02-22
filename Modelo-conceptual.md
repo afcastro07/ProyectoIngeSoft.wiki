@@ -9,3 +9,6 @@
 |Ventas - Productos| Relaciona las ventas con la identificación del producto vendido. | |
 | Productos - Proveedores | Relaciona el producto vendido con el numero de identificación del proveedor del articulo. | |
 |Email - Proveedores| Relaciona el correo del cliente con el ID del proveedor para así identificarlo.| |
+
+
+***
