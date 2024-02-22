@@ -1,4 +1,1 @@
-
-## Enunciado del proyecto
-
-## Modelo conceptual
+# Modelo conceptual
