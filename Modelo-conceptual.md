@@ -1,4 +1,4 @@
-[Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Modelo_Conceptual.png)
+![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Modelo_Conceptual.png)
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
