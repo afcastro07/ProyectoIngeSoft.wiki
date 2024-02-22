@@ -1,3 +1,4 @@
+Diagrama 1
 ![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Modelo_Conceptual.png)
 
 |Concepto | Descripción | Observaciones|
@@ -12,3 +13,4 @@
 
 
 ***
+Diagrama 2
