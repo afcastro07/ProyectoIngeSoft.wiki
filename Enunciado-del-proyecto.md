@@ -1,4 +1,4 @@
-Nos dirigimos a ustedes en representación de TecNicha, una empresa dedicada a la importación y distribución de productos para vehículos en la zona centro de la ciudad. Actualmente, estamos buscando mejorar nuestro sistema de gestión de inventario y ventas para optimizar nuestras operaciones y brindar un mejor servicio a nuestros clientes.
+TecNicha, una empresa dedicada a la importación y distribución de productos para vehículos en la zona centro de la ciudad. Actualmente, estamos buscando mejorar nuestro sistema de gestión de inventario y ventas para optimizar nuestras operaciones y brindar un mejor servicio a nuestros clientes.
 
 Nuestra empresa se encarga de importar una variedad de productos para vehículos, los cuales distribuimos a diferentes almacenes en la zona. Estos productos son adquiridos de diversos proveedores, y nuestro inventario incluye partes del motor, amortiguadores, sistemas de frenos, accesorios, entre otros.
 
