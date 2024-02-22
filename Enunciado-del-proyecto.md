@@ -2,18 +2,16 @@
 ***
 
 
-_La empresa TecNicha es una empresa que se dedica a importar productos para vehiculos y
-los vende a almacenes de la zona centro de la ciudad. Los productos los adquiere de varios
-proveedores.
-El listado de inventario de productos cuenta con partes del motor, amortiguación,sistema
-de frenos y accesorios.
-Para registrar un nuevo producto debe tenerse el proveedor registrado. El producto
-adicionado cuenta con el costo, referencia, marca, modelo, descripcion e imagen.
-Los productos adicionado se suman a los existentes.
-El vendedor registra la venta de productos con un valor igual al costo + 20%, descontando
-del inventario.
-El venderdor puede ver lista de disponibilidad de productos, puede buscar un producto
-por codigo.
-La venta debe ser mínimo de 3 productos. Si la compra realizada es por mas de 10
-productos tengra un descuento del 25% sobre el total.
-El podrá enviar un correo a un proveedor solicitando los productos que este dispone._
+_Nos dirigimos a ustedes en representación de TecNicha, una empresa dedicada a la importación y distribución de productos para vehículos en la zona centro de la ciudad. Actualmente, estamos buscando mejorar nuestro sistema de gestión de inventario y ventas para optimizar nuestras operaciones y brindar un mejor servicio a nuestros clientes.
+
+Nuestra empresa se encarga de importar una variedad de productos para vehículos, los cuales distribuimos a diferentes almacenes en la zona. Estos productos son adquiridos de diversos proveedores, y nuestro inventario incluye partes del motor, amortiguadores, sistemas de frenos, accesorios, entre otros.
+
+Para mejorar nuestro proceso de registro de productos, buscamos desarrollar una aplicación que nos permita lo siguiente:
+
+Registrar un nuevo producto, asegurando que el proveedor esté previamente registrado. Los datos a incluir para cada producto son: costo, referencia, marca, modelo, descripción e imagen.
+Sumar los nuevos productos al inventario existente de manera automática.
+Permitir a los vendedores registrar ventas de productos, calculando el valor de venta como el costo más un 20% y descontándolo del inventario.
+Facilitar a los vendedores el acceso a una lista de disponibilidad de productos y la capacidad de búsqueda por código de producto.
+Establecer que la venta mínima sea de 3 productos y aplicar un descuento del 25% sobre el total en compras de más de 10 productos.
+Habilitar la función para que los vendedores puedan enviar correos electrónicos a los proveedores solicitando los productos disponibles.
+Apreciamos su atención a este proyecto y esperamos que puedan proporcionarnos un presupuesto detallado y un cronograma de desarrollo. Estamos abiertos a discutir cualquier aspecto adicional que consideren relevante._
