@@ -1,5 +1,5 @@
 # Modelo conceptual
- * Enunciado del proyecto
+ * [Enunciado del proyecto](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n#enunciado-del-proyecto)
  * Modelo Conceptual
 
 ***
