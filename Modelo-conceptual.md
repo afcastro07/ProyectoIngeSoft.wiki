@@ -4,3 +4,5 @@
 |--- |--- |--- |
 |Ventas|  |  |
 |Productos|  |  |
+|Email| | |
+|Proveedores|  |  |
