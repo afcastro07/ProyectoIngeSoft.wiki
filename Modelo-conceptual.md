@@ -14,3 +14,4 @@ Diagrama 1
 
 ***
 Diagrama 2
+![Diagrama 2](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/InventariosDiagrama.jpg)
