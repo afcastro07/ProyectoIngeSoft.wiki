@@ -1,16 +1,39 @@
-TecNicha, una empresa dedicada a la importación y distribución de productos para vehículos en la zona centro de la ciudad. Actualmente, estamos buscando mejorar nuestro sistema de gestión de inventario y ventas para optimizar nuestras operaciones y brindar un mejor servicio a nuestros clientes.
+¡Por supuesto! Aquí tienes una versión más concisa y clara del enunciado:
 
-Nuestra empresa se encarga de importar una variedad de productos para vehículos, los cuales distribuimos a diferentes almacenes en la zona. Estos productos son adquiridos de diversos proveedores, y nuestro inventario incluye partes del motor, amortiguadores, sistemas de frenos, accesorios, entre otros.
+---
 
-Para mejorar nuestro proceso de registro de productos, buscamos desarrollar una aplicación que nos permita lo siguiente:
+# Sistema de Gestión de Inventario y Ventas para TecNicha
 
-1. Registrar un nuevo producto, asegurando que el proveedor esté previamente registrado. Los datos a incluir para cada producto son: costo, referencia, marca, modelo, descripción e imagen.
-2. Sumar los nuevos productos al inventario existente de manera automática.
-3. Permitir a los vendedores registrar ventas de productos, calculando el valor de venta como el costo más un 20% y descontándolo del inventario.
-4. Facilitar a los vendedores el acceso a una lista de disponibilidad de productos y la capacidad de búsqueda por código de producto.
-5. Establecer que la venta mínima sea de 3 productos y aplicar un descuento del 25% sobre el total en compras de más de 10 productos.
-6. Habilitar la función para que los vendedores puedan enviar correos electrónicos a los proveedores solicitando los productos disponibles.
+La empresa **TecNicha** se dedica a importar productos para vehículos y los vende a almacenes en la zona centro de la ciudad. Los productos son adquiridos de varios proveedores.
 
-Apreciamos su atención a este proyecto y esperamos que puedan proporcionarnos un presupuesto detallado y un cronograma de desarrollo. Estamos abiertos a discutir cualquier aspecto adicional que consideren relevante.
+## Funcionalidades del Sistema:
 
-Quedamos a su disposición para cualquier consulta o aclaración que puedan necesitar.
+1. **Registro de Productos:**
+   - Para agregar un nuevo producto, se debe tener registrado al proveedor correspondiente.
+   - Cada producto incluye información como:
+     - **Costo**
+     - **Referencia**
+     - **Marca**
+     - **Modelo**
+     - **Descripción**
+     - **Imagen**
+
+2. **Inventario:**
+   - Los productos adicionados se suman al inventario existente.
+
+3. **Registro de Ventas:**
+   - El vendedor registra las ventas de productos.
+   - El valor de venta es igual al costo del producto más un 20%.
+   - Se descuenta el producto vendido del inventario.
+
+4. **Consulta de Disponibilidad:**
+   - El vendedor puede ver la lista de productos disponibles.
+   - Puede buscar un producto por su código.
+
+5. **Requisitos Especiales para Ventas:**
+   - Las ventas deben ser de al menos 3 productos.
+   - Si la compra es de más de 10 productos, se aplica un descuento del 25% sobre el total.
+
+6. **Comunicación con Proveedores:**
+   - El vendedor puede enviar correos a los proveedores para solicitar los productos disponibles.
+
