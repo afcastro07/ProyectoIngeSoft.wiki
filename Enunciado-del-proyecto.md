@@ -1,7 +1,3 @@
-¡Por supuesto! Aquí tienes una versión más concisa y clara del enunciado:
-
----
-
 # Sistema de Gestión de Inventario y Ventas para TecNicha
 
 La empresa **TecNicha** se dedica a importar productos para vehículos y los vende a almacenes en la zona centro de la ciudad. Los productos son adquiridos de varios proveedores.
