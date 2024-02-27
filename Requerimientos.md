@@ -9,5 +9,5 @@
 |RQ-07 | Solicitud de productos a proveedores: El sistema debe permitir al vendedor enviar un correo electrónico a un proveedor solicitando los productos que este dispone. El correo electrónico debe incluir la información del proveedor, los productos solicitados y la cantidad deseada.| @Vendedor | Julián Pérez|
 |RQ-08 |El sistema debe generar reportes de ventas por periodo de tiempo (diario, semanal, mensual). Los reportes deben mostrar la información de la venta (fecha, cliente, productos vendidos, valor total). El sistema debe generar reportes de inventario por categoría.| @Vendedor | Julián Pérez|
 |RQ-09 |Seguridad:  El sistema debe tener un sistema de seguridad que permita controlar el acceso a las diferentes funcionalidades del sistema. Los usuarios deben tener diferentes niveles de acceso según su rol en la empresa (administrador, vendedor).| @Vendedor | Julián Pérez|
-|RQ-10 |El sistema debe tener establecido un mínimo de ventas para realizar la compra de al menos 3 productos por misma categoría. | @Vendedor | Julián Pérez|
+|RQ-10 |El sistema debe tener establecido un mínimo la compra de mínimo 3 productos para la misma categoría. | @Vendedor | Julián Pérez|
 
