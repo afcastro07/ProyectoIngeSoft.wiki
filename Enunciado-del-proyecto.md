@@ -6,7 +6,7 @@ La empresa **TecNicha** se dedica a importar productos para vehículos y los ven
 
 1. **Registro de Productos:**
    - Para agregar un nuevo producto, se debe tener registrado al proveedor correspondiente.
-   - Cada producto incluye información como:
+   - Cada producto debe incluir la siguiente información:
      - **Costo**
      - **Referencia**
      - **Marca**
