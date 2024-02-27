@@ -1,5 +1,5 @@
 Diagrama 1
-![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Modelo_Conceptual.png)
+![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagramasintítulo.drawio(2).png)
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
