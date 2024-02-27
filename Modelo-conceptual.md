@@ -18,7 +18,7 @@
 
 
 ***
-DIAGRAMA 2
+**DIAGRAMA 2:**
 
 ![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/InventariosDiagrama.jpg)
 
