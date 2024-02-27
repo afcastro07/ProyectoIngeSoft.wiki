@@ -14,4 +14,6 @@ Diagrama 1
 
 ***
 Diagrama 2
+![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/InventariosDiagrama.jpg)
+
 
