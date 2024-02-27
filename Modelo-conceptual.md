@@ -1,4 +1,4 @@
-DIAGRAMA 1
+**DIAGRAMA 1:**
 
 ![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20sin%20título.drawio%20(2).png)
 
