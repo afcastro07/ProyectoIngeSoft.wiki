@@ -1,10 +1,10 @@
 |Campo| Información|
 |-- | --
 | Nombre | Registro de proveedores
-| Descripción | Este caso de uso permite registrar los diferentes proveedores con la información necesaria como: NIT, nombre, dirección, teléfono y correo.
-| Datos salida | !Registro existoso¡
-| Actor |
-| Requerimiento base |
+| Descripción | Este caso de uso permite registrar los diferentes proveedores con la información necesaria.
+| Datos salida | !Registro exitoso¡
+| Actor | Vendedor
+| Requerimiento base | El sistema debe permitir que el vendedor pueda registrar la información de los diferentes proveedores como: NIT, nombre, dirección, teléfono y correo.
 | Precondiciones |
 | Postcondiciones |
 |Mockup| N.A
