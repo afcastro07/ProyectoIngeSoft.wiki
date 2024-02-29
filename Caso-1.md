@@ -1,7 +1,7 @@
 |Campo| Información|
 |-- | --
 | Nombre | Registro de proveedores
-| Descripción | 
+| Descripción | Este caso de uso permite registrar los diferentes proveedores con la información necesaria como: NIT, nombre, dirección, teléfono y correo.
 | Datos salida |
 | Actor |
 | Requerimiento base |
