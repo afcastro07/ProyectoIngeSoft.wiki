@@ -1,6 +1,6 @@
 |Código | Nombre corto | Prioridad
 |-- | -- | --
-| [CU-01](Caso-1) | Registrar de los proveedores| Alta 
+| [CU-01](Caso-1) | Registrar los proveedores| Alta 
 | [CU-02](Caso-2) | Registrar nuevos productos| Alta 
 | [CU-03](Caso-3) | Clasificar los productos| Media
 | [CU-04](Caso-4) | Registrar ventas| Alta
