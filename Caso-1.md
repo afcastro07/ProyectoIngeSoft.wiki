@@ -1,5 +1,6 @@
 |Campo| Información|
 |-- | --
+| Autor | @afcastro07 - @WorthCode 29/02/2024
 | Nombre | Registro de proveedores
 | Descripción | Este caso de uso permite registrar los diferentes proveedores con la información necesaria.
 | Datos salida | NIT, nombre, dirección, teléfono y correo.
