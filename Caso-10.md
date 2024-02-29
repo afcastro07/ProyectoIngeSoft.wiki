@@ -6,6 +6,6 @@
 | Datos salida |N/A|
 | Actor |Vendedor|
 | Requerimiento base |RQ-09
-| Precondiciones |El usuario debe estar autenticado en el sistema. Los roles de usuario (administrador o vendedor) deben estar definidos previamente en el sistema
+| Precondiciones |El usuario debe estar autenticado en el sistema. Los roles de usuario (administrador o vendedor) deben estar creados previamente en el sistema
 | Postcondiciones |El usuario puede acceder a las funcionalidades permitidas según su rol. Se registra un registro de auditoría para cada intento de acceso, indicando si fue exitoso o denegado
 |Mockup| N.A
