@@ -1,11 +1,21 @@
 |Campo| Información|
 |-- | --
-| Autor |
-| Nombre |Control de Acceso Basado en Roles|
-| Descripción |El sistema debe implementar un sistema de seguridad que permita controlar el acceso a las diversas funcionalidades según los roles de los usuarios dentro de la empresa. Los roles principales son administrador y vendedor. Se establecerán diferentes niveles de acceso para garantizar la seguridad de la información y limitar las acciones que cada usuario puede realizar en el sistema|
+| Autor |@Vendedor
+| Nombre |Controlar acceso de diferentes funciones según los roles|
+| Descripción |Se debe implementar una clase "Seguridad", que permita crear y controlar los roles de los usuarios dentro de la empresa para gestionar el acceso a las diversas funcionalidades. Los roles principales son administrador y vendedor. Se establecerán diferentes niveles de acceso para garantizar la seguridad de la información y limitar las acciones que cada usuario puede realizar en el sistema|
+| Datos Entrada|N/A|
 | Datos salida |N/A|
 | Actor |Vendedor|
 | Requerimiento base |RQ-09
 | Precondiciones |El usuario debe estar autenticado en el sistema. Los roles de usuario (administrador o vendedor) deben estar creados previamente en el sistema
-| Postcondiciones |El usuario puede acceder a las funcionalidades permitidas según su rol. Se registra un registro de auditoría para cada intento de acceso, indicando si fue exitoso o denegado
+| Postcondiciones |Se registra un log de auditoría para cada intento de acceso, indicando si fue exitoso o denegado
 |Mockup| N.A
+
+# Flujo
+
+|Actor | Sistema
+-- | --
+|1. Hace click sobre el nombre del álbum |  |
+|  | 2. Se consulta en la persistencia los datos del álbum|
+|  | 3. Se carga en la pantalla la información del álbum y sus canciones|
+
