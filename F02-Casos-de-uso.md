@@ -1,4 +1,4 @@
 |Código | Nombre corto | Prioridad
 |-- | -- | --
-| CU## >> | << detalle >> | Alta / Media / Baja
-| CU## >> | << detalle >> | Alta / Media / Baja
+| CU01 | << detalle >> | Alta / Media / Baja
+| CU02 | << detalle >> | Alta / Media / Baja
