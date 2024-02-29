@@ -8,5 +8,6 @@
 | [CU-06](Caso-6) | Consultar disponibilidad de productos | Media
 | [CU-07](Caso-7) | Búsqueda de los productos | Media |
 | [CU-08](Caso-8) | Enviar correo electrónico al proveedor | Media |
-| [CU-09](Caso-9) | Generar reportes | Media |
+| [CU-09](Caso-9) | Editar información de los proveedores | Media |
 | [CU-10](Caso-10)| Controlar acceso de diferentes funciones según los roles | Alta
+| [CU-11](Caso-11) | Editar información de los productos | Media |
