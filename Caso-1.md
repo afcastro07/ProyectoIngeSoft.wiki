@@ -1,7 +1,7 @@
 |Campo| Información|
 |-- | --
-| Nombre |
-| Descripción |
+| Nombre | Registro de proveedores
+| Descripción | 
 | Datos salida |
 | Actor |
 | Requerimiento base |
