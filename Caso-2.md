@@ -13,15 +13,15 @@
 
 |Actor | Sistema
 -- | --
-|1. Hacer click al botón llamado "Ingresar nuevo proveedor". |  |
-|  | 2. Aparece formulario "nuevo proveedor".|
-|3. Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, email y teléfono.|
-|4. Hacer click al botón guardar proveedor.|
+|1. Hacer click al botón llamado "Ingresar nuevo producto". |  |
+|  | 2. Aparece formulario llamado "nuevo producto".|
+|3. Se ingresa los datos del producto: proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto. |
+|4. Hacer click al botón guardar producto.|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
 
 # Excepciones
 Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
-|3. El proveedor ya esta registrado en el sistema | Generar un mensaje en un popup|
+|3. El producto ya esta registrado en el sistema | Generar un mensaje en un popup|
 |4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
