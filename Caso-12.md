@@ -21,7 +21,7 @@
 |4. Llena registro de usuarios| |
 |5. Hace click sobre el boton guardar usuario| |
 
-# Exceciones
+# Excepciones
 Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
