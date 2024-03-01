@@ -16,7 +16,7 @@
 |Actor | Sistema
 -- | --
 |1. Hace click sobre el boton crear usuario|  |
-|  | 2. Se consulta en la persistencia los datos del proveedor|
+|  | 2. Se consulta en la persistencia los datos del cliente|
 |  | 3. Aparece formulario de registro de usuarios|
 |4. Llena registro de usuarios| |
 |5. Hace click sobre el boton guardar usuario| |
