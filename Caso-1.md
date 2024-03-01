@@ -27,3 +27,4 @@ Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
 |3. El proveedor ya esta registrado en el sistema | Generar un mensaje en un popup|
+|4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
