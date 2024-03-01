@@ -1,12 +1,12 @@
 |Campo| Información|
 |-- | --
-| Autor |@Vendedor
-| Nombre |Controlar acceso de diferentes funciones según los roles|
+| Autor |@Administrador
+| Nombre |Crear roles|
 | Descripción |Se debe implementar una clase "Seguridad", que permita crear y controlar los roles de los usuarios dentro de la empresa para gestionar el acceso a las diversas funcionalidades. Los roles principales son administrador y vendedor. Se establecerán diferentes niveles de acceso para garantizar la seguridad de la información y limitar las acciones que cada usuario puede realizar en el sistema|
 | Datos Entrada|N/A|
 | Datos salida |N/A|
-| Actor |Vendedor|
-| Requerimiento base |RQ-09
+| Actor |Administrador|
+| Requerimiento base |RQ-08
 | Precondiciones |El usuario debe estar autenticado en el sistema. Los roles de usuario (administrador o vendedor) deben estar creados previamente en el sistema
 | Postcondiciones |Se registra un log de auditoría para cada intento de acceso, indicando si fue exitoso o denegado
 |Mockup| N.A
