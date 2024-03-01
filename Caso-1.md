@@ -5,7 +5,7 @@
 | Descripción | El sistema permite registrar proveedores con su información básica con NIT, nombre, dirección, teléfono y correo electrónico.
 | Datos entrada | ID proveedor, ciudad, dirección, nombre, email y teléfono.
 | Datos salida | Confirmación de registro con éxito. 
-| Actor | Proveedor
+| Actor | Administrador
 | Requerimiento base | El sistema debe permitir el registro de proveedores con los datos mencionados.
 | Precondiciones | RQ-09.
 | Postcondiciones | El proveedor queda registrado al sistema.
