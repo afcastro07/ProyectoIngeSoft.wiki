@@ -10,3 +10,17 @@
 | Precondiciones | La existencia legal de un proveedor.
 | Postcondiciones | El proveedor queda registrado al sistema.
 |Mockup| N.A
+
+
+# Flujo
+
+|Actor | Sistema
+-- | --
+|1. Hace click sobre el nombre del álbum |  |
+|  | 2. Se consulta en la persistencia los datos del álbum|
+|  | 3. Se carga en la pantalla la información del álbum y sus canciones|
+
+# Exceciones
+Paso | Solución
+|-- | --|
+||2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
