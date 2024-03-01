@@ -2,7 +2,7 @@
 |-- | --
 | Autor | David Martínez 29/02/2024
 | Nombre | Registro de proveedores
-| Descripción | El sistema permite registrar proveedores con su información básica con NIT, nombre, dirección, teléfono y correo electrónico.
+| Descripción | El sistema permite registrar proveedores con su información básica con ID proveedor, ciudad, dirección, nombre, email y teléfono.
 | Datos entrada | ID proveedor, ciudad, dirección, nombre, email y teléfono.
 | Datos salida | Confirmación de registro con éxito. 
 | Actor | Administrador
