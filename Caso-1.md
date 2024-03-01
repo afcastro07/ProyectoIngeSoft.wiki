@@ -6,8 +6,8 @@
 | Datos entrada | ID proveedor, ciudad, dirección, nombre, email y teléfono.
 | Datos salida | Confirmación de registro con éxito. 
 | Actor | Administrador
-| Requerimiento base | El sistema debe permitir el registro de proveedores con los datos mencionados.
-| Precondiciones | RQ-09.
+| Requerimiento base | RQ-09.
+| Precondiciones | El usuario debe estar autenticado en el sistema como administrador.
 | Postcondiciones | El proveedor queda registrado al sistema.
 |Mockup| N.A
 
