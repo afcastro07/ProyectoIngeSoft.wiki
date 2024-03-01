@@ -1,11 +1,27 @@
 |Campo| Información|
 |-- | --
-| Autor | @afcastro07 - @WorthCode 29/02/2024
+| Autor | David Martínez 
 | Nombre | Registrar nuevos productos
 | Descripción | Permite registrar nuevos productos al sistema.
-| Datos salida | proveedor del producto, costo de adquisición, referencia única, marca, modelo, descripción detallada e imagen del producto.
+| Datos entrada | proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto.
+| Datos salida | N\A
 | Actor | Administrador
-| Requerimiento base | 
-| Precondiciones |
-| Postcondiciones |
+| Requerimiento base | RQ-09.
+| Precondiciones | El usuario debe estar autenticado en el sistema.
+| Postcondiciones | El producto queda registrado en el sistema.
 |Mockup| N.A
+
+|Actor | Sistema
+-- | --
+|1. Hacer click al botón llamado "Ingresar nuevo proveedor". |  |
+|  | 2. Aparece formulario "nuevo proveedor".|
+|3. Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, email y teléfono.|
+|4. Hacer click al botón guardar proveedor.|
+|  | 5. Se genera la persistencia de los datos en el sistema.|
+
+# Excepciones
+Paso | Solución
+|-- | --|
+|2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. El proveedor ya esta registrado en el sistema | Generar un mensaje en un popup|
+|4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
