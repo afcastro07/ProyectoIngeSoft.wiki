@@ -22,4 +22,4 @@
 # Exceciones
 Paso | Solución
 |-- | --|
-||2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
