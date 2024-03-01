@@ -15,11 +15,13 @@
 
 |Actor | Sistema
 -- | --
-|1. Hace click sobre el nombre del álbum |  |
-|  | 2. Se consulta en la persistencia los datos del álbum|
-|  | 3. Se carga en la pantalla la información del álbum y sus canciones|
+|1. Hace click sobre el boton crear usuario|  |
+|  | 2. Se consulta en la persistencia los datos del proveedor|
+|  | 3. Aparece formulario de registro de usuarios|
 
 # Exceciones
 Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. Al consultar la información, se confirma que el usuario ya existe en el sistema| Generar un mensaje en un popup|
+|4. Al validar el formulario, existen campos pendientes por diligenciar| Generar un mensaje en un popup|
