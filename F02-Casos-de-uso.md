@@ -11,7 +11,6 @@
 | [CU-09](Caso-9) | Buscar los productos | Media |
 | [CU-10](Caso-10) | Enviar correo electrónico al proveedor | Media |
 | [CU-11](Caso-11) | Editar información de los proveedores | Media |
-| [CU-12](Caso-12)| Controlar acceso de diferentes funciones según los roles | Alta
+| [CU-12](Caso-12)| Crear roles | Alta
 | [CU-13](Caso-13) | Editar información de los productos | Media |
-| [CU-14](Caso-14) | Crear roles | Alta |
-| [CU-15](Caso-15) | Buscar los proveedores | Alta |
+| [CU-14](Caso-14) | Buscar los proveedores | Alta |
