@@ -16,8 +16,8 @@ Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, em
 
 |Actor | Sistema
 -- | --
-|1. Hacer click al botón llamado "Ingresar nuevo proveedor" |  |
-|  | 2. Aparece formulario "nuevo proveedor"|
+|1. Hacer click al botón llamado "Ingresar nuevo proveedor". |  |
+|  | 2. Aparece formulario "nuevo proveedor".|
 |3. Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, email y teléfono.|
 |4. Hacer click al botón guardar proveedor.|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
