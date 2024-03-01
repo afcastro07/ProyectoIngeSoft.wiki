@@ -25,4 +25,5 @@ Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, em
 # Excepciones
 Paso | Solución
 |-- | --|
-||2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. El proveedor ya esta registrado en el sistema | Generar un mensaje en un popup|
