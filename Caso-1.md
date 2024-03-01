@@ -4,7 +4,7 @@
 | Nombre | Registro de proveedores
 | Descripción | El sistema permite registrar proveedores con su información básica con ID proveedor, ciudad, dirección, nombre, email y teléfono.
 | Datos entrada | ID proveedor, ciudad, dirección, nombre, email y teléfono.
-| Datos salida | Confirmación de registro con éxito. 
+| Datos salida | N.A
 | Actor | Administrador
 | Requerimiento base | RQ-09.
 | Precondiciones | El usuario debe estar autenticado en el sistema como administrador.
