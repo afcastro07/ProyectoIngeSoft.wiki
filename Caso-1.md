@@ -1,6 +1,6 @@
 |Campo| Información|
 |-- | --
-| Autor | @afcastro07 - @WorthCode 29/02/2024
+| Autor | David Martínez 29/02/2024
 | Nombre | Registro de proveedores
 | Descripción | El sistema permite registrar proveedores con su información básica con NIT, nombre, dirección, teléfono y correo electrónico.
 | Datos entrada | ID proveedor, ciudad, dirección, nombre, email y teléfono.
