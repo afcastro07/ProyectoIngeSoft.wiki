@@ -11,7 +11,7 @@
 | Postcondiciones | El proveedor queda registrado al sistema.
 |Mockup| N.A
 
-Se ingresa los datos del proveedor: ID proveedor, ciudad, dirección, nombre, email y teléfono
+
 # Flujo
 
 |Actor | Sistema
