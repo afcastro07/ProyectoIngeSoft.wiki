@@ -26,5 +26,5 @@
 Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
-|3. El producto ya esta registrado en el sistema | Generar un mensaje en un popup|
+|3. La venta ya esta registrado en el sistema | Generar un mensaje en un popup|
 |4. El formulario tiene uno o varios campos vacíos. | Generar un mensaje en un popup|
