@@ -24,4 +24,12 @@
 |  |7. Si la venta aplica se mostrar "descuento aplicado" y el total de la venta con el descuento.| |
 
 
+# Excepciones
+
+Paso | Solución
+|-- | --|
+|2. Al ingresar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. La venta no hay mínimo 10 productos para aplicar al descuento | Generar un mensaje en un popup|
+|4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
+
 
