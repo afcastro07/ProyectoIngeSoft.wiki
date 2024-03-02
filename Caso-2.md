@@ -11,7 +11,7 @@
 | Postcondiciones | El producto queda registrado en el sistema.
 |Mockup| N.A
 
-#Fujo
+# Fujo
 
 |Actor | Sistema
 -- | --
