@@ -11,6 +11,8 @@
 | Postcondiciones | El producto queda registrado en el sistema.
 |Mockup| N.A
 
+#Fujo
+
 |Actor | Sistema
 -- | --
 |1. Hacer click al botón llamado "Ingresar nuevo producto". |  |
