@@ -18,3 +18,11 @@
 |3. Se ingresa los datos del proveedor: Id_categoría, nombre_categoria.|
 |4. Hacer click al botón guardar.|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
+
+# Excepciones
+Paso | Solución
+|-- | --|
+|2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. El proveedor ya esta registrado en el sistema | Generar un mensaje en un popup|
+|4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
+|5. El formulario no aparece la categoría del producto.  | Generar un mensaje en un popup|
