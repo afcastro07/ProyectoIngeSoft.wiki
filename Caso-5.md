@@ -20,7 +20,7 @@
 |3. Se ingresa los productos de la venta : Id de los productos de la venta y la venta total.|
 |4. Hacer click al botón aplicar venta.|
 |  |5. El sistema cuenta si hay mínimo 10 productos ingresados para aplicar.| |
-|  |6. Se realiza el descuento del 25% al total de la venta .| |
+|  |6. Se realiza el descuento del 25% al total de de la venta .| |
 |  |7. Si la venta aplica se mostrar "descuento aplicado" y el total de la venta con el descuento.| |
 
 
