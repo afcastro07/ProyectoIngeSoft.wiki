@@ -24,3 +24,10 @@
 |  |6. Se realiza el descuento del 20% al total de de la venta .| |
 |  |7. Si la venta aplica se muestra "20% adicionado" y el  valor total de la venta con la adición.| |
 
+# Excepciones
+
+Paso | Solución
+|-- | --|
+|2. Al ingresar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
+|3. La venta no hay mínimo 3 productos para generar la venta | Generar un mensaje en un popup|
+|4. El formulario tiene uno o varios campos pendientes o vacíos | Generar un mensaje en un popup|
