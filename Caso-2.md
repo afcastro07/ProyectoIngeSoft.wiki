@@ -15,8 +15,8 @@
 
 |Actor | Sistema
 -- | --
-|1. Hacer click al botón llamado "Actualizar producto". |  |
-|  | 2. Aparece formulario llamado "Actualizar producto".|
+|1. Hacer click al botón llamado "Registrar producto". |  |
+|  | 2. Aparece formulario llamado "Registrar producto".|
 |3. Se ingresa los datos del producto: proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto. |
 |4. Hacer click al botón guardar producto.|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
