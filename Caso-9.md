@@ -1,7 +1,7 @@
 |Campo| Información|
 |-- | --
 | Autor | David Martínez 
-| Nombre | Consultar disponibilidad de productos
+| Nombre | Buscar productos*
 | Descripción | El sistema permita consultar cuantos productos hay disponibles.
 | Datos entrada | ID del producto.
 | Datos salida | N.A
