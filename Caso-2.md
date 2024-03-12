@@ -6,17 +6,17 @@
 | Datos entrada | proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto.
 | Datos salida | N\A
 | Actor | Administrador
-| Requerimiento base | RQ-09.
-| Precondiciones | El usuario debe estar autenticado en el sistema.
-| Postcondiciones | El producto queda registrado en el sistema.
+| Requerimiento base | RQ-02.
+| Precondiciones | El usuario debe estar autenticado en el sistema. EL producto debe existir en el sistema
+| Postcondiciones | El producto queda actualizado en el sistema.
 |Mockup| N.A
 
 # Fujo
 
 |Actor | Sistema
 -- | --
-|1. Hacer click al botón llamado "Ingresar nuevo producto". |  |
-|  | 2. Aparece formulario llamado "nuevo producto".|
+|1. Hacer click al botón llamado "Actualizar producto". |  |
+|  | 2. Aparece formulario llamado "Actualizar producto".|
 |3. Se ingresa los datos del producto: proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto. |
 |4. Hacer click al botón guardar producto.|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
@@ -25,5 +25,5 @@
 Paso | Solución
 |-- | --|
 |2. Al consultar la información se obtiene una abrupta desconexión de la persistencia | Generar un mensaje en un popup|
-|3. El producto ya esta registrado en el sistema | Generar un mensaje en un popup|
+|3. El producto ya existe con los mismos datos en el sistema | Generar un mensaje en un popup|
 |4. El formulario tiene uno o varios campos vacíos. | Generar un mensaje en un popup|
