@@ -3,19 +3,19 @@
 | Autor | Andres Castro
 | Nombre | Buscar proveedores
 | Descripción | El sistema permita buscar un proveedor especifico.
-| Datos entrada | ID del proveedor, nombre del proveedor.
-| Datos salida | N.A
+| Datos entrada | ID del proveedor o nombre del proveedor.
+| Datos salida | Información registrada en el sistema del proveedor especifico
 | Actor | Administrador
 | Requerimiento base | RQ-01.
-| Precondiciones | El usuario debe estar autenticado en el sistema como administrador. 
-| Postcondiciones | Se mostrara el proveedor de lo contrario mostrara que no se encuentra el proveedor en el sistema.
+| Precondiciones | El usuario debe estar autenticado en el sistema. 
+| Postcondiciones | Se mostrara el proveedor de lo contrario el sistema mostrara una alerta "No se encuentra el proveedor en el sistema".
 |Mockup| N.A
 
 # Flujo
 
 |Actor | Sistema
 -- | --
-|1. Hacer click al botón llamado "Buscar del proveedor ". |  |
+|1. Hacer click al botón llamado "Buscar del proveedor". |  |
 |  | 2. Aparece formulario "Buscar proveedores ".|
 |3. Se ingresa el id o nombre del proveedores que desea consultar.|
 |4. Hacer click al botón Consultar.|
