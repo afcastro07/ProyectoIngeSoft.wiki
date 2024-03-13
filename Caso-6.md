@@ -19,7 +19,7 @@
 |  | 2. Aparece formulario "IVA".|
 |3. Se ingresa los productos de la venta : Id de los productos de la venta y el valor de la venta total.|
 |4. Hacer click al botón aplicar IVA.|
-|  |5. El sistema cuenta si hay mínimo 3 productos ingresados para aplicar.| |
+|  |5. El sistema cuenta si hay mínimo 3 productos ingresados para aplicar el IVA.| |
 |  |6. Se calcula el IVA del 19% al total de la venta .| |
 |  |7. Si la venta aplica se muestra "descuento aplicado" y el total de la venta con el descuento.| |
 
