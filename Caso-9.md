@@ -1,13 +1,13 @@
 |Campo| Información|
 |-- | --
-| Autor | David Martínez 
-| Nombre | Buscar productos*
-| Descripción | El sistema permita buscar un producto en especifico.
-| Datos entrada | ID del producto.
-| Datos salida | N.A
+| Autor | Andres Castro 
+| Nombre | Buscar productos
+| Descripción | El sistema permita buscar un producto en especifico, por Id o por nombre de producto.
+| Datos entrada | ID  o nombre del producto.
+| Datos salida | Datos del producto
 | Actor | Administrador
-| Requerimiento base | RQ-09.
-| Precondiciones | El usuario debe estar autenticado en el sistema como administrador.
+| Requerimiento base | RQ-02.
+| Precondiciones | El usuario debe estar autenticado en el sistema como administrador. 
 | Postcondiciones | Se mostrara el producto de lo contrario mostrara que no se encuentra el producto en el sistema.
 |Mockup| N.A
 
