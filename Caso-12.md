@@ -2,9 +2,9 @@
 |-- | --
 | Autor |Andrés Castro 29/02/2024
 | Nombre |Crear roles|
-| Descripción |Se debe implementar una clase que permita crear y controlar los roles de los usuarios, para establecer diferentes niveles de acceso, garantizar la seguridad de la información y limitar las acciones que cada usuario puede realizar en el sistema|
+| Descripción |El administrador debe poder crear y controlar los roles de los usuarios para el sistema para establecer niveles de acceso y limitar las acciones que cada usuario puede realizar en el sistema|
 | Datos Entrada| Nombre del rol, área encargada, y nivel de seguridad del rol|
-| Datos salida |N/A|
+| Datos salida |Rol Creado|
 | Actor |Administrador|
 | Requerimiento base |N/A|
 | Precondiciones |El usuario administrador debe estar autenticado en el sistema. Solo el administrador puede Crear Roles. 
