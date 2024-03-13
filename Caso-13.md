@@ -1,13 +1,13 @@
 |Campo| Información|
 |-- | --
-| Autor | Andres Castro
+| Autor | Andrés Castro
 | Nombre | Editar información de los productos
-| Descripción | El sistema permite editar productos ya registrados su información básica (proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto).
+| Descripción | El sistema permite editar información de los productos ya registrados en el sistemas (proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto).
 | Datos entrada | proveedor del producto, costo, referencia única, marca, modelo, descripción detallada e imagen del producto.
-| Datos salida | N\A
+| Datos salida | Producto actualizado
 | Actor | Administrador
 | Requerimiento base | RQ-02.
-| Precondiciones | El usuario debe estar autenticado en el sistema. EL producto debe existir en el sistema
+| Precondiciones | El usuario debe estar autenticado en el sistema. El producto debe existir en el sistema
 | Postcondiciones | El producto queda actualizado en el sistema.
 |Mockup| N.A
 
