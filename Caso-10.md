@@ -3,8 +3,8 @@
 | Autor | Andres Castro
 | Nombre | Enviar correo electrónico al proveedor
 | Descripción | El sistema debe enviar correo electronico.
-| Datos entrada | Mail de proveedor. Formato de correo
-| Datos salida | N.A
+| Datos entrada | Email de proveedor. Formato de correo establecido
+| Datos salida | Email enviado
 | Actor | Administrador
 | Requerimiento base | RQ-01.
 | Precondiciones | El usuario debe estar autenticado en el sistema como administrador. El proveedor debe existir en el sistema.
@@ -17,9 +17,9 @@
 -- | --
 |1. Hacer click al botón llamado "Buscar del proveedor". |  |
 |  | 2. Aparece formulario "Buscar proveedor".|
-|3. Se ingresa el mail del proveedor que desea consultar.|
-|4. Hacer click al botón Consultar.|
-|  | 5. Se genera una pantalla donde se mostrara el formato de correo establecido.|
+|3. El sistema entrega el mail del proveedor registrado que desea.|
+|4. Hacer click al botón "Comunicarse con proveedor".|
+|  | 5. Se genera una pantalla donde se mostrara el formato de correo establecido y el correo registrado|
 
 # Excepciones
 
