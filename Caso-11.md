@@ -1,8 +1,8 @@
 |Campo| Información|
 |-- | --
-| Autor | Andres Castro
+| Autor | Andrés Castro
 | Nombre | Editar información de los proveedores
-| Descripción | El sistema permite editar proveedores ya registrados su información básica (ciudad, dirección, nombre, email y teléfono).
+| Descripción | El sistema permite editar la información de proveedores ya registrados(ciudad, dirección, nombre, email y teléfono).
 | Datos entrada | Ciudad, dirección, nombre, email y teléfono.
 | Datos salida | N.A
 | Actor | Administrador
@@ -18,8 +18,8 @@
 -- | --
 |1. Hacer click al botón llamado "Editar proveedor". |  |
 |  | 2. Aparece formulario "Editar proveedor".|
-|3. Se ingresa los datos del proveedor: Ciudad, dirección, nombre, email y teléfono.|
-|4. Hacer click al botón guardar proveedor.|
+|3. Se ingresa los datos del proveedor que requieren ser actualizados (Ciudad, dirección, nombre, email y teléfono).|
+|4. Hacer click al botón "Guardar proveedor".|
 |  | 5. Se genera la persistencia de los datos en el sistema.|
 
 # Excepciones
