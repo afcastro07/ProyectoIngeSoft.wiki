@@ -22,4 +22,17 @@
 
 ![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/InventariosDiagrama.jpg)
 
+|Concepto | Descripción | Observaciones|
+|--- |--- |--- |
+|Proveedor| Representa los proveedores que suministran las partes para vender.|  |
+|Producto| Representa los productos de repuestos y sus atributos.|  |
+|Categoria| Representa las categorias de los productos disponibles.|  |
+|Detalle_venta| Representa los detalles de cantidades y valores de una venta.|  |
+|Cliente| Representa las características e información acerca del cliente.|  |
+|Venta| Representa los detalles de productos, valores y cantidades de una venta.|  |
+|Parametros| Representa los valores de los descuentos e impuestos.|  |
+|Contado| Contiene los valores de pagos de contado.|  |
+|Credito| Contiene los valores de pagos de Credito.|  |
+|Forma_Pago| Representa la selección de la forma de pago escogida por un cliente.|  |
+
 
