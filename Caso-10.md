@@ -1,8 +1,8 @@
 |Campo| Información|
 |-- | --
-| Autor | Andres Castro
+| Autor | Andrés Castro
 | Nombre | Enviar correo electrónico al proveedor
-| Descripción | El sistema debe enviar correo electronico.
+| Descripción | El sistema debe permitir enviar correos electrónicos al proveedor, según se necesite.
 | Datos entrada | Email de proveedor. Formato de correo establecido
 | Datos salida | Email enviado
 | Actor | Administrador
