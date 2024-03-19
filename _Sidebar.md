@@ -15,3 +15,8 @@
 
 ***
 ### Formatos
+
+### Diseño
+ * [Diagrama casos de uso]()
+ * [Diagrama de clases]()
+ * [Diagrama de clases]()
