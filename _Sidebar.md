@@ -19,4 +19,5 @@
 ### Diseño
  * [Diagrama casos de uso]()
  * [Diagrama de clases]()
- * [Diagrama de clases]()
+ * [Diagrama de secuencia]()
+ * [Diagrama entidad realicion]()
