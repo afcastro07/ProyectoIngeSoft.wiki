@@ -12,7 +12,7 @@
 
 ### Diseño UML de la solución
 * [Diseño UML](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
-
+***
 
 ### Diseño
  * [Diagrama casos de uso](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-casos-de-uso)
