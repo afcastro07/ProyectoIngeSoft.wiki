@@ -1,2 +1,2 @@
 # Diagrama de casos de uso
-error 404 .jpeg
+https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20Casos%20de%20Uso.jpeg
