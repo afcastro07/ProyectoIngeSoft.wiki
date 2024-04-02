@@ -1,1 +1,1 @@
-[Diagrama de clases](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20de%20clases.jpg)
+![Diagrama de clases](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20de%20clases.jpg)
