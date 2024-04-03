@@ -14,7 +14,7 @@
  * [Diagrama casos de uso](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-casos-de-uso)
  * [Diagrama de clases](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-clases)
  * [Diagrama de secuencia](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-Secuencia)
- * [Diagrama entidad-relación]()
+ * [Diagrama entidad-relación](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-Entidad%E2%80%90Relacion)
 
 ***
 ### Formatos
