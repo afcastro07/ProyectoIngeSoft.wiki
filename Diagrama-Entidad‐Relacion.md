@@ -1,1 +1,1 @@
-Diagrama pendiente ... Error 404
+[](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Entidad-realcion.png)
