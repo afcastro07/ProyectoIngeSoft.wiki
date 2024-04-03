@@ -20,7 +20,7 @@
 ***
 **DIAGRAMA 2:**
 
-![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/InventariosDiagrama.jpg)
+![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20Conceptual.jpg)
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
