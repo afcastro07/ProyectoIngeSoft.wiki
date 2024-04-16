@@ -4,12 +4,19 @@
 
 ***
 Group:co.ucentral.sistemas
+
 Artifac: "nombre de mi app" (Solucioninmueble)
+
 Descripcion: "Proyecto para solucionar la reserva de inmuebles" Cada quien define
+
 Java - Maven  - 3.2.4
+
 Dependencias:
+
 Lombox
+
 Spring Web
+
 ***
 
 
