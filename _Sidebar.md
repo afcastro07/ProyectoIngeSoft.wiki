@@ -11,7 +11,7 @@
 ***
 
 ### Diseño
- * [Estilo de trabajo]()
+ * [Estilo de trabajo](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Flujo-de-trabajo)
  * [Diagrama casos de uso](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-casos-de-uso)
  * [Diagrama de clases](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-clases)
  * [Diagrama de secuencia](https://github.com/afcastro07/ProyectoIngeSoft/wiki/Diagrama-de-Secuencia)
