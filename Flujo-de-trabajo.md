@@ -3,7 +3,7 @@
 **GitLab Flow - RAMAS PERMANENTES**
 
 ***
-Group:co.ucentral.sistemas
+Group: co.ucentral.sistemas
 
 Artifac: "nombre de mi app" (Solucioninmueble)
 
