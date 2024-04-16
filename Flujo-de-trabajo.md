@@ -1,1 +1,1 @@
-**GitLab Flow: RAMAS TEMPORALES:**
+**GitLab Flow: RAMAS PERMANENTES**
