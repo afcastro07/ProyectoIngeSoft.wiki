@@ -38,6 +38,9 @@ Los colaboradores podrían tener permisos de lectura y escritura en las ramas de
 
 # Ambientes de trabajo:
 **- Desarrollo:** Los desarrolladores trabajan en sus propias ramas para implementar nuevas características o correcciones de errores.
+
 **- Pruebas:** Una vez que una característica está completa, se puede implementar en un entorno de pruebas para realizar pruebas adicionales antes de fusionarla con la rama principal.
+
 **- Preproducción:** Después de que las características se hayan probado en el entorno de pruebas y estén listas para ser lanzadas, se pueden implementar en un entorno de preproducción para realizar pruebas finales antes de la implementación en producción.
+
 **- Producción:** Finalmente, las características se implementan en el entorno de producción y están disponibles para los usuarios finales.
