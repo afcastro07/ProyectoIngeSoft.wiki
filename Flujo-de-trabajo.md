@@ -1,7 +1,8 @@
 ![GitLab Flow - RAMAS PERMANENTES](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/gitlabPermanentes.jpg)
 
-***
+**GitLab Flow - RAMAS PERMANENTES**
 
+***
 Group:co.ucentral.sistemas
 Artifac: "nombre de mi app" (Solucioninmueble)
 Descripcion: "Proyecto para solucionar la reserva de inmuebles" Cada quien define
@@ -9,12 +10,8 @@ Java - Maven  - 3.2.4
 Dependencias:
 Lombox
 Spring Web
-
-
 ***
 
-
-**GitLab Flow - RAMAS PERMANENTES**
 
 # Repositorios:
 
