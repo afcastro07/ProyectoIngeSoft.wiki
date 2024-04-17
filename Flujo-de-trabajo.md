@@ -1,25 +1,6 @@
 **GitLab Flow - RAMAS PERMANENTES**
 ![GitLab Flow - RAMAS PERMANENTES](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/gitlabPermanentes.jpg)
 
-
-***
-Group: co.ucentral.sistemas
-
-Artifac: "nombre de mi app" (Solucioninmueble)
-
-Descripcion: "Proyecto para solucionar la reserva de inmuebles" Cada quien define
-
-Java - Maven  - 3.2.4
-
-Dependencias:
-
-Lombox
-
-Spring Web
-
-***
-
-
 # Repositorios:
 
 GitHub o GitLab para este flujo de trabajo, ambas plataformas ofrecen funcionalidades similares para gestionar repositorios Git y colaborar en proyectos.
