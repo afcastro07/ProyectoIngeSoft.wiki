@@ -20,7 +20,7 @@
 ***
 **DIAGRAMA 2:**
 
-![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/82419211/d8690dd7-a12b-48d9-988a-a98f8e05c64c)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/82419211/18a900b1-29ff-4fe1-9aef-7a67ab661e72)
 
 
 |Concepto | Descripción | Observaciones|
