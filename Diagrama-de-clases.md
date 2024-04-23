@@ -1,2 +1,2 @@
 Version 1
-![Diagrama de clases](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20de%20clases%20v2.jpg)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/71417443/2cfb12bb-07bd-4582-9b83-1dc118ce5b62)
