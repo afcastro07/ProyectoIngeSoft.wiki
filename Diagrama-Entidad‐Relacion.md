@@ -1,2 +1,2 @@
 Versión 1
-![Entidad-Relación versión 1](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Entidad-realcion.png)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/71417443/55213669-980a-4fe3-b37a-9df0a3f63b1c)
