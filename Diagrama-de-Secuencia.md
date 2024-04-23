@@ -1,2 +1,1 @@
-
-![Diagrama de secuencia](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20Secuencia%20visual-paradigm.jpg)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/71417443/77ca085a-9642-452c-a8bf-060d9f31873b)
