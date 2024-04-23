@@ -1,6 +1,6 @@
 **DIAGRAMA 1:**
 
-![Modelo conceptual](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20sin%20título.drawio%20(2).png)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/82419211/4f50e1c8-1c39-4a1e-bf78-53102bd49bf9)
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
@@ -20,7 +20,8 @@
 ***
 **DIAGRAMA 2:**
 
-![Modelo conceptual ](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/Diagrama%20Conceptual.jpg)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/82419211/d8690dd7-a12b-48d9-988a-a98f8e05c64c)
+
 
 |Concepto | Descripción | Observaciones|
 |--- |--- |--- |
