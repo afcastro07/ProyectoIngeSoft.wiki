@@ -1,5 +1,5 @@
 **GitLab Flow - RAMAS PERMANENTES**
-![GitLab Flow - RAMAS PERMANENTES](https://github.com/afcastro07/ProyectoIngeSoft/blob/main/gitlabPermanentes.jpg)
+![image](https://github.com/afcastro07/ProyectoIngeSoft/assets/71417443/dc62a26c-f29d-4d97-9d7e-caf21ee207a0)
 
 # Repositorios:
 
