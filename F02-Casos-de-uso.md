@@ -1,5 +1,5 @@
-|Código | Nombre corto | Prioridad| QUIEN
-|-- | -- | --
+|Código | Nombre corto | Prioridad| Trabajo
+|-- | -- | --|
 | [CU-01](Caso-1) | Registrar los proveedores| Alta | A
 | [CU-02](Caso-2) | Registrar nuevos productos| Alta | D 
 | [CU-03](Caso-3) | Clasificar los productos| Media | D
