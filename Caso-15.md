@@ -3,7 +3,7 @@
 | Autor | David Martinez
 | Nombre | Enlistar productos
 | Descripción | El sistema permita mostrar los productos registrados.
-| Datos entrada | ID del proveedor o nombre del proveedor.
+| Datos entrada | Ninguno.
 | Datos salida | Productos registrados.
 | Actor | Administrador
 | Requerimiento base | RQ-02.
