@@ -14,3 +14,4 @@
 | [CU-12](Caso-12)| Crear roles | Alta | A/D
 | [CU-13](Caso-13) | Editar información de los productos | Media | D
 | [CU-14](Caso-14) | Buscar los proveedores | Alta | A
+| [CU-15](Caso-15) | Enlistar los productos registrados | Alta | D
